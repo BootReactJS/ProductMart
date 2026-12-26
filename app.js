@@ -1,0 +1,16 @@
+const efunction = require("express")
+const cors = require("cors")
+const AuthRoute = require("./routes/authRoute.js")
+
+const connectDB = require("./config/mongodb.js")
+const expressobject = efunction();
+
+expressobject.use(cors());
+expressobject.use(efunction.json());
+expressobject.use("/api/auth" , AuthRoute );
+
+
+expressobject.listen(4972, (req, resp) => {
+    console.log("server started on port 4972")
+    connectDB();
+})
