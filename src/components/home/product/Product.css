@@ -1,0 +1,7 @@
+.Product {
+     width: 20vw;
+     height:30vh;
+     border: 5px solid transparent;
+     /* border: 0 0 5px black; */
+     margin-top: 10px;
+}
